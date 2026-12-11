@@ -1,0 +1,22 @@
+# Dữ liệu thật — cookie, mật khẩu proxy, token phiên, người dùng: KHÔNG BAO GIỜ commit
+data/
+output/
+may-chay.json
+
+# Bản build
+_app/
+*.exe
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Khác
+*.log
+.vscode/
+.idea/
+Thumbs.db
