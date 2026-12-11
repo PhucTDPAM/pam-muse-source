@@ -2,6 +2,8 @@
 
 Pam Muse là ứng dụng Windows dùng nhiều tài khoản **Muse** (muse.ai) cùng lúc để tạo ảnh, tạo video, sửa video và tải nội dung theo link, chạy theo hàng đợi. Ứng dụng có giao diện web, phân quyền nhân sự, cho phép **nhóm bên ngoài** dùng chung qua internet, và mỗi nhóm có **máy chạy** riêng: tài khoản Muse của nhóm chạy trên máy của nhóm đó.
 
+> Dùng AI agent (Antigravity, Claude Code, Cursor…)? Agent tự đọc `AGENTS.md`, trong đó có quy tắc an toàn và cách build/kiểm thử.
+
 Tài liệu này dành cho người tiếp nhận và vận hành mã nguồn. Đọc hết mục 1–5 là đủ để chạy, build và phát hành. Mục 6 trở đi là tài liệu tham khảo khi cần sửa code.
 
 ---
@@ -72,7 +74,9 @@ DP Muse/
 │  └─ assets/               logo.ico, ảnh logo gốc, logo cũ (luu-tru/)
 ├─ Chay tu ma nguon.bat     Chạy app từ mã nguồn
 ├─ requirements.txt
-└─ README.md
+├─ README.md
+├─ AGENTS.md              Hướng dẫn cho AI agent (Antigravity, Claude Code, Cursor…)
+└─ CLAUDE.md, GEMINI.md, .agent/rules/   Trỏ về AGENTS.md cho từng công cụ
 
 Không có trong repo (sinh ra khi chạy, đã chặn bằng .gitignore):
 ├─ Pam Muse.exe, _app/      Bản build (PyInstaller onedir)
